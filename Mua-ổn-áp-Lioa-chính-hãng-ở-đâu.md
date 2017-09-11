@@ -10,4 +10,4 @@ Trong quá trình phân phối các sản phẩm ổn áp chính hãng của Lio
 Để tránh khách hàng mua phải hàng giả, hàng nhái tiền mất tật mang, Lioa.net.vn đã tổng hợp lại 5 đặc điểm để phát hiện ổn áp nhái mời các bạn tham khảo:
 Ở đây bạn cũng có thể trả lời được câu hỏi mà bao khách hàng đang thắc mắc: **[Ổn áp nào tốt nhất hiện nay](https://lioa.net.vn/giai-dap-on-ap-nao-tot-nhat-hien-nay)**<br/>
 Chúng tôi tự tin và khẳng định trách nhiệm của mình đối với quý khách hàng: không ngừng cải tiến kỹ thuật để mang đến cho khách hàng những sản phẩm chất lượng, ngày càng hoàn thiện hơn, giá cả hợp lý đúng với sự tin dùng của quý khách hàng đối với nhãn hiệu ổn áp STANDA trên thị trường.<br/>
-Xem bài viết: [Ổn áp lioa 10kva chính hãng](https://github.com/minhmien94/lioa/wiki/On-ap-Lioa-10-kva-dung-cho-gia-dinh)
+Xem bài viết: [On ap Lioa 10 kva dung cho gia dinh](https://github.com/minhmien94/lioa/wiki/On-ap-Lioa-10-kva-dung-cho-gia-dinh)
