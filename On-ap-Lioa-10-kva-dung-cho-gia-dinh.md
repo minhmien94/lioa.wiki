@@ -16,7 +16,8 @@ Kiểu dáng	Kiểu dáng (kích thước, trọng lượng) thay đổi không 
 Công ty Cổ phần Standa là đơn vị phân phối trực tiếp các sản phẩm **ổn áp lioa, ổn áp standa chính hãng**, xem chi tiết các mẫu sản phẩm tại website:  [https://lioa.net.vn](https://lioa.net.vn)
 ### Hình ảnh sản phẩm
 Ổn áp lioa 10kva chính hãng được sản xuất chắc chắn có màu nâu truyền thống, trên sản phẩm có ghi công ty sản xuất Lioa Nhật Linh
-![ổn áp lioa 10kva](https://bizweb.dktcdn.net/thumb/large/100/203/776/files/on-ap-lioa-standa-10kva-10kw-gia-bao-nhieu.jpg?v=1502091789558)
+![ổn áp lioa 10kva](https://bizweb.dktcdn.net/thumb/large/100/203/776/files/on-ap-lioa-standa-10kva-10kw-gia-bao-nhieu.jpg?v=1502091789558)<br/>
+Sản phẩm công suất khác: [Ổn áp Lioa 5 kva](https://github.com/minhmien94/lioa/wiki/%E1%BB%94n-%C3%A1p-Lioa-5-kva)
 ### Địa chỉ nhà phân phối
 Trung Tâm Ổn Áp Cầu Giấy - Hà Nội
 
