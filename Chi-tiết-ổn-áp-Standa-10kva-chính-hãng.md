@@ -18,6 +18,7 @@ Các sản phẩm hàng nhái thường có tên như: STANDAR, STANDA-RS ....vv
 + Trên mỗi sản phẩm được dán tem xác thực SMS đảm bảo hàng chính hãng.
 Về thân máy: ổn áp Standa 10kva có màu xanh thẫm truyền thống nước sơn sắc nét và có chữ Standa trên đỉnh máy<br/>
 ![đỉnh máy ổn áp standa 10kva chính hãng](https://bizweb.dktcdn.net/100/203/776/files/on-ap-standa-10kva-in-chim.jpg?v=1504758498123)<br/>
+Xem bài viết: [Các model ổn áp Lioa 20kva chính hãng](https://github.com/minhmien94/lioa/wiki/C%C3%A1c-model-%E1%BB%95n-%C3%A1p-Lioa-20kva-ch%C3%ADnh-h%C3%A3ng)
 ### Thông số kỹ thuật ổn áp Standa 10kva
 Điện áp vào 50V ~ 250V
 
