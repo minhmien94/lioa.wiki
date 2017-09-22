@@ -22,4 +22,5 @@ Hình ảnh sản phẩm:
 ![ổn áp Lioa 10kva dri](https://bizweb.dktcdn.net/100/203/776/files/on-ap-liao-10kva-dri.jpg?v=1505875121737)
 ### Giá bán
 Sản phẩm được Công ty cổ phần Standa Việt Nam phân phối chính thức với mức giá **6.500.000đ (sáu triệu năm trăm ngàn đồng)**
-Sản phẩm được miễn phí vận chuyển và lắp đặt tại nhà. 
+Sản phẩm được miễn phí vận chuyển và lắp đặt tại nhà. Bảo hành 4 năm từ nhà sản xuất hoặc 3 năm kể từ ngày bán.
+Công ty Cổ phần Standa Việt Nam là nhà phân phối uy tin, phân phối nhiều sản phẩm, ổn áp, biến áp các thiết bị điện dân dụng và công nghiệp.
