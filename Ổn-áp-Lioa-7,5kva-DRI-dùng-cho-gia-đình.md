@@ -27,3 +27,4 @@ Khối lượng: 26kg
 
 Bảo hành: 36 tháng
 
+Bài viết: [ổn áp lioa thương hiệu lâu đời nhất tại Việt Nam](https://github.com/minhmien94/lioa/wiki/%E1%BB%94n-%C3%A1p-Lioa-th%C6%B0%C6%A1ng-hi%E1%BB%87u-l%C3%A2u-%C4%91%E1%BB%9Di-nh%E1%BA%A5t-t%E1%BA%A1i-Vi%E1%BB%87t-Nam)
