@@ -7,8 +7,8 @@ Phía bên dưới là Logo LiOA chữ đỏ được in sắc nét.
 Tiếp theo đó là dòng chữ máy tự động ổn áp viết bằng tiếng Anh, ngay dưới đó là ký hiệu model sản phẩm.
 Các máy ổn áp LiOa 1 pha có 3 loại model chính theo 3 dải điện áp:
 * Dải điện áp 150v-250v ký hiệu SH-10000
-* Dải điện áp 90v-250v ký hiệu DRI-10000
-* Dải điện áp 50v-250v ký hiệu DRII-10000
+* Dải điện áp 90v-250v ký hiệu Lioa DRI-10000
+* Dải điện áp 50v-250v ký hiệu [Lioa DRII-10000](https://lioa.net.vn/on-ap-lioa-10kva-drii-1-pha-drii-10-000)
 ### Mặt trước máy Lioa 10kva
 Mặt trước máy bao gồm thông số kỹ thuật ở phía bên trái mặt trước. bên phải có 1 công tắc đóng mở.
 2 quai xách ở mặt trước và mặt trên máy giúp thuận tiên di chuyển.
