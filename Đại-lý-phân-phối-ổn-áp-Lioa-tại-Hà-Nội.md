@@ -1,5 +1,5 @@
 ## Đại lý phân phối ổn áp LiOA tại Hà Nội
-Công ty cổ phần Standa Việt Nam là đại lý nhân phối [ổn áp LiOA tại Hà Nội](https://lioa.net.vn) chuyên phân phối các sản phẩn **ổn áp LiOA**, ổn áp Standa chính hãng.
+Công ty cổ phần Standa Việt Nam là đại lý nhân phối ổn áp LiOA tại Hà Nội có website: [https://lioa.net.vn](https://lioa.net.vn) chuyên phân phối các sản phẩn **ổn áp LiOA**, ổn áp Standa chính hãng.
 Các sản phẩm của công ty kinh doanh bao gồm các model **ổn áp dùng cho gia đình**, nhà hàng, khách sạn, cả những máy công suất lớn cho các nhà máy xí nghiệp. Các máy biến áp 1 pha, biến áp 3 pha.
 Một số công suất tiêu biểu như LiOA 10kva DRI
 ![LiOa 10kva DRI](https://bizweb.dktcdn.net/100/203/776/files/on-ap-liao-10kva-dri.jpg?v=1505875121737)<br/>
