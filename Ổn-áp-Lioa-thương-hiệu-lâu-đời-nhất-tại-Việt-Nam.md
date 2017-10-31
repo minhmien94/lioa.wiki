@@ -1,5 +1,5 @@
 ## Giới thiệu về ổn áp Lioa
-[Ổn áp Lioa](https://lioa.net.vn) - Lioa Nhật Linh là thiết bị ổn định dòng điện do ông Nguyễn Chí Linh nghiên cứu chế tạo ra từ năm 1988. Thời đó nền kinh tế Việt Nam còn khó khăn mạng lưới điện còn yếu để an toàn cho các thiết bị điện người dân hay dùng súp-vôn-tơ chỉnh bằng tay. Ngoài ra, những thiết bị điện từ Nhật Bản sử dụng điện áp 110v không thể sử dụng. Nhận thấy thiếu sót này ông Nguyễn Chí Linh đã nghiên cứu chế tạo ra máy tự động ổn áp mang tên **Lioa**.
+[https://lioa.net.vn](https://lioa.net.vn) - Lioa Nhật Linh là thiết bị ổn định dòng điện do ông Nguyễn Chí Linh nghiên cứu chế tạo ra từ năm 1988. Thời đó nền kinh tế Việt Nam còn khó khăn mạng lưới điện còn yếu để an toàn cho các thiết bị điện người dân hay dùng súp-vôn-tơ chỉnh bằng tay. Ngoài ra, những thiết bị điện từ Nhật Bản sử dụng điện áp 110v không thể sử dụng. Nhận thấy thiếu sót này ông Nguyễn Chí Linh đã nghiên cứu chế tạo ra máy tự động ổn áp mang tên **Lioa**.
 ## Các model ổn áp Lioa dùng cho gia đình
 Lioa là dòng sản phẩm có các mẫu công suất nhỏ nhất từ 0,5kva cho đến cao hơn. Hiện nay các sản phẩm công suất nhỏ như 0,5kva, 1kva hầu như không còn được sử dụng do số thiết bị điện trong nhà tăng lên đáng kể. Một số công suất hay được dùng như:<br/>
 **Ổn áp Lioa 5kva** có thể sử dụng cho một điều hoà và một số thiết bị điện khác như tivi, tủ lạnh, quạt, bóng đèn  thắp sáng,...
@@ -67,5 +67,4 @@ Hiệu suất (%) không nhỏ hơn
 
 Giá bán: chưa bao gồm thuế VAT.
 Hình thức giao hàng: chỉ cần đặt **mua ổn áp lioa chính hãng**, chúng tôi sẽ giao hàng đến tận nơI mà không tính phí vận chuyển (cách nộI thành hà nộI không quá 15km). ĐốI với khách hàng ngoạI tỉnh, quý khách sau khi liên hệ đặt hàng, chúng tôI sẽ vận chuyển đến bến xe theo yêu cầu, nhà xe thanh toán và  chúng tôi giao hàng.
-Trang chủ: [https://lioa.net.vn](https://lioa.net.vn)
 
