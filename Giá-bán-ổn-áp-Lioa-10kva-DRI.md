@@ -1,7 +1,7 @@
 ## Giá bán LiOA 10kva DRI tại đại lý chính hãng
 Các sản phẩm ổn áp của LiOA Nhật Linh luôn có được độ tin cậy cao trong lòng người dùng. Đặc biệt các sản phẩm công suất tầm trung như [LiOA 10kva DRI](https://lioa.net.vn/on-ap-lioa-10kva-dri-1-pha) được nhiều người dùng quan tâm và trở thành sản phẩm bán chạy nhiều năm liền.
 ### Giá bán chuẩn
-Trên thị trường có rất nhiều nhà phân phối cùng kinh doanh sản phẩm này và có nhiều mức giá khác nhau tùy địa điểm. Dưới đây là giá bán và thông tin chi tiết về sản phẩm [đại lý ổn áp Lioa](https://lioa.net.vn) cung cấp:
+Trên thị trường có rất nhiều nhà phân phối cùng kinh doanh sản phẩm này và có nhiều mức giá khác nhau tùy địa điểm. Dưới đây là giá bán và thông tin chi tiết về sản phẩm [đại lý ổn áp Lioa Nhật Linh](https://lioa.net.vn) cung cấp:
 Thông tin chi tiết:
 Model: DRI-10000
 
