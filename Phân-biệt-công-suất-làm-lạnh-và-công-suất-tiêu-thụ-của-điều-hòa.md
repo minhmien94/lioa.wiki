@@ -1,4 +1,4 @@
-Trên website lioa.net.vn và một số website khác có hướng dẫn cách tính công suất của điều hòa ( miền nam thường gọi là máy lạnh) để chọn mua [ổn áp](https://lioa.net.vn). Lioa.net.vn nhận thấy có nhiều khách hàng vào đọc bài và để lại ý kiến rằng cách tính trên website không đúng với số công suất ghi trên điều hòa. Hôm nay, chúng tôi sẽ giải thích điều này cho quý khách.<br/>
+Trên website lioa.net.vn và một số website khác có hướng dẫn cách tính công suất của điều hòa ( miền nam thường gọi là máy lạnh) để chọn mua ổn áp [Lioa Nhật Linh](https://lioa.net.vn). Lioa.net.vn nhận thấy có nhiều khách hàng vào đọc bài và để lại ý kiến rằng cách tính trên website không đúng với số công suất ghi trên điều hòa. Hôm nay, chúng tôi sẽ giải thích điều này cho quý khách.<br/>
 ![hình bình luận của độc giả](https://bizweb.dktcdn.net/100/203/776/files/cong-suat-dieu-hoa.png?v=1505548149101)<br/>
 Phản hồi của độc giả trên một website mà chúng tôi chụp được
 Phân biệt công suất làm lạnh và công suất tiêu thụ của điều hòa
