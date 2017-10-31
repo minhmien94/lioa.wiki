@@ -1,5 +1,5 @@
 ## Ổn áp Lioa được công ty cổ phần Standa Việt Nam phân phối chính thức
-[ổn áp lioa](https://lioa.net.vn) là sản phẩm được tin cậy nhiều năm liền với người dùng Việt Nam. Ngoài **ổn áp Lioa**, công ty cổ phần Standa còn phân phối các sản phẩm khác như máy biến áp 1 pha, biến áp 3 pha, các thiết bị điện dân dụng, trường học, xí nghiệp.
+[Lioa Nhật Linh](https://lioa.net.vn) là sản phẩm được tin cậy nhiều năm liền với người dùng Việt Nam. Ngoài **ổn áp Lioa**, công ty cổ phần Standa còn phân phối các sản phẩm khác như máy biến áp 1 pha, biến áp 3 pha, các thiết bị điện dân dụng, trường học, xí nghiệp.
 Các model nổi bật công ty phân phối:<br/>
 [Ổn áp Lioa 5kva](https://lioa.net.vn/on-ap-lioa-5kva): sử dụng phổ biến trong các gia đình có thiết bị điện công suất nhỏ như: tivi, tủ lạnh, quạt....Với tính năng bảo vệ 3 trong 1: Bảo vệ quá áp, bảo vệ quá tải, đóng ngắt tự động giúp thiết bị điện của bạn được bảo vệ an toàn và yên tâm hơn khi sử dụng.
 **Thông số kỹ thuật cơ bản:**
