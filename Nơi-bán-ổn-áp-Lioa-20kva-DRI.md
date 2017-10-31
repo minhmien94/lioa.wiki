@@ -1,4 +1,4 @@
-Trong đợt nắng nóng vừa qua nhu cầu sử dụng điện của người dân tăng cao khiến cho lưới điện có phần kém đi. Một số gia đình đã lựa chọn mua ổn áp lioa để ổn định điện áp của gia đình mình. Tuy nhiên trên thị trường xuất hiện nhiều hàng nhái với giá rẻ hơn rất nhiều khiến các gia đình hoang mang không biết đâu là [nơi bán ổn áp lioa](https://lioa.net.vn).
+Trong đợt nắng nóng vừa qua nhu cầu sử dụng điện của người dân tăng cao khiến cho lưới điện có phần kém đi. Một số gia đình đã lựa chọn mua ổn áp lioa để ổn định điện áp của gia đình mình. Tuy nhiên trên thị trường xuất hiện nhiều hàng nhái với giá rẻ hơn rất nhiều khiến các gia đình hoang mang không biết đâu là nơi bán ổn áp lioa.
 Dựa vào nhu cầu thị trường và điều kiện các gia đình Lioa.net.vn nhận thấy mẫu sản phẩm phù hợp với phần lớn các gia đình có sử dụng nhiều thiết bị điện công suất lớn là mẫu **công suất 20kva**.<br/>
 ![ổn áp lioa 20kva dri](https://bizweb.dktcdn.net/100/203/776/files/lioa-20kva-dri.png?v=1505721677056)
 ## Nơi mua ổn áp Lioa 20kva
