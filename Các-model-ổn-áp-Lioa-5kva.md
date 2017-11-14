@@ -1,5 +1,5 @@
 ## Các model ổn áp Lioa 5kva cho gia đình
-Máy tự động [Lioa 5kva](https://lioa.net.vn) là mẫu có công suất nhỏ sử dụng trong gia đình có tác dụng kéo điện lên 220v hoặc 110v cho các thiết bị hoạt động khi điện quá yếu hoặc quá mạnh để tránh cháy nổ. Máy do công ty Lioa Nhật Linh sản xuất và được phân phối bởi Lioa.net.vn.
+Máy tự động là mẫu có công suất nhỏ sử dụng trong gia đình có tác dụng kéo điện lên 220v hoặc 110v cho các thiết bị hoạt động khi điện quá yếu hoặc quá mạnh để tránh cháy nổ. Máy do công ty Lioa Nhật Linh sản xuất và được phân phối bởi Lioa.net.vn.
 Máy có 3 model chính nhưng hiện nay chỉ 2 model được nhiều người sử dụng đó là Lioa 5kva DRII và Lioa 5kva DRI
 ### Ổn áp Lioa 5kva DRII
 [Ổn áp Lioa 5kva DRII](https://lioa.net.vn/on-ap-lioa-5kva-drii-1-pha) là mẫu có dải điện áp cực rộng 50v-250v, với dải điện áp này máy có thể đưa điện áp về 220v/110v khi điện áp đầu vào ở trong khoảng 50v-250v. Những gia đình điện lưới yếu, bóng đèn bị đỏ không sáng phù hợp sử dụng model này.
